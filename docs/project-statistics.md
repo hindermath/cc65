@@ -169,16 +169,16 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 |---|---:|
 | Textbasis / Text base | 783856 lines |
 | Textdateien / Text files | 5738 |
-| Beobachtbarer Zeitraum / Observable period | 2025-11-30..2026-11-23 |
-| Aktivtage / Active days | 133 |
-| Relevante Commits / Relevant commits | 419 |
-| Zeilen je Aktivtag / Lines per active day | 5893.7 |
+| Beobachtbarer Zeitraum / Observable period | 2025-12-14..2026-12-12 |
+| Aktivtage / Active days | 130 |
+| Relevante Commits / Relevant commits | 408 |
+| Zeilen je Aktivtag / Lines per active day | 6029.7 |
 | Peak-Tag im Fenster / Peak day in window | 2026-11-13 / 57741 |
 | Peak-Woche im Fenster / Peak week in window | 2026-11-08 / 58047 |
 | Laengste Serie / Longest streak | 11 days |
-| Speedup vs. 80 lines/day | 73.7x |
-| Speedup vs. 100 lines/day | 58.9x |
-| Methodik / Methodology | v2; source `ae76774f4e71` |
+| Speedup vs. 80 lines/day | 75.4x |
+| Speedup vs. 100 lines/day | 60.3x |
+| Methodik / Methodology | v2; source `21d52f336906` |
 
 ### Artefaktmix / Artifact Mix
 
@@ -199,25 +199,25 @@ Die Balken teilen die aktuelle getrackte Textbasis in stabile Kategorien. Prozen
 ### Tagesaktivitaet / Daily Activity
 
 ```text
-Wochen / Weeks 01..26 | 2025-11-30..2026-05-30
-So/Su  0 1 0 0 0 0 2 2 0 0 0 0 0 1 0 0 2 1 0 4 2 1 0 0 1 1
-Mo/Mo  1 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 4 0 0 0 0 2
-Di/Tu  0 0 0 0 0 0 4 0 0 0 0 0 0 0 4 0 0 4 0 0 0 1 0 0 1 2
-Mi/We  2 0 0 0 0 3 3 0 0 0 0 0 0 0 3 1 0 0 0 0 3 0 2 3 0 0
-Do/Th  0 0 0 0 0 1 0 1 0 0 1 0 0 1 2 0 3 2 0 0 0 4 0 0 0 4
-Fr/Fr  0 0 0 0 0 0 0 0 0 1 0 0 0 0 3 0 0 4 0 2 4 0 1 1 2 2
-Sa/Sa  2 0 0 0 0 3 2 1 0 0 0 0 0 0 0 2 2 0 0 0 0 0 0 0 0 0
+Wochen / Weeks 01..26 | 2025-12-14..2026-06-13
+So/Su  0 0 0 0 2 2 0 0 0 0 0 1 0 0 2 1 0 4 2 1 0 0 1 1 2 0
+Mo/Mo  1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 4 0 0 0 0 2 0 0
+Di/Tu  0 0 0 0 4 0 0 0 0 0 0 0 4 0 0 4 0 0 0 1 0 0 1 2 0 0
+Mi/We  0 0 0 3 3 0 0 0 0 0 0 0 3 1 0 0 0 0 3 0 2 3 0 0 2 2
+Do/Th  0 0 0 1 0 1 0 0 1 0 0 1 2 0 3 2 0 0 0 4 0 0 0 4 0 3
+Fr/Fr  0 0 0 0 0 0 0 1 0 0 0 0 3 0 0 4 0 2 4 0 1 1 2 2 0 1
+Sa/Sa  0 0 0 3 2 1 0 0 0 0 0 0 0 2 2 0 0 0 0 0 0 0 0 0 0 0
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-05-31..2026-11-28
-So/Su  2 0 4 0 0 0 1 4 3 1 4 4 0 1 0 4 4 0 4 0 3 3 0 0 0 0
-Mo/Mo  0 0 1 1 0 1 4 4 0 0 0 2 0 0 0 0 4 3 0 0 2 0 0 2 0 1
-Di/Tu  0 0 0 0 0 0 3 4 4 0 0 0 0 2 0 0 0 0 1 0 2 1 3 0 0 -
-Mi/We  2 2 0 0 0 0 0 2 4 1 0 0 0 2 0 0 0 1 1 2 2 0 0 0 0 -
-Do/Th  0 3 0 1 4 0 1 4 0 0 4 0 0 0 0 0 1 0 0 2 1 0 0 2 0 -
-Fr/Fr  0 1 0 0 2 4 4 4 1 0 1 0 0 0 0 0 0 0 0 0 2 0 0 4 3 -
-Sa/Sa  0 0 2 0 4 4 2 4 2 1 2 0 0 0 3 4 4 3 3 0 0 0 0 1 0 -
+Wochen / Weeks 27..52 | 2026-06-14..2026-12-12
+So/Su  4 0 0 0 1 4 3 1 4 4 0 1 0 4 4 0 4 0 3 3 0 0 0 0 0 0
+Mo/Mo  1 1 0 1 4 4 0 0 0 2 0 0 0 0 4 3 0 0 2 0 0 2 0 1 0 1
+Di/Tu  0 0 0 0 3 4 4 0 0 0 0 2 0 0 0 0 1 0 2 1 3 0 0 0 0 0
+Mi/We  0 0 0 0 0 2 4 1 0 0 0 2 0 0 0 1 1 2 2 0 0 0 0 0 0 0
+Do/Th  0 1 4 0 1 4 0 0 4 0 0 0 0 0 1 0 0 2 1 0 0 2 0 0 0 0
+Fr/Fr  0 0 2 4 4 4 1 0 1 0 0 0 0 0 0 0 0 0 2 0 0 4 3 0 0 0
+Sa/Sa  2 0 4 4 2 4 2 1 2 0 0 0 3 4 4 3 3 0 0 0 0 1 0 0 0 0
 ```
 
 DE: 0 = keine Aenderung; 1 = 1..79; 2 = 80..399; 3 = 400..1599; 4 = 1600+ geaenderte Textzeilen; - = noch nicht abgelaufen.
@@ -227,24 +227,24 @@ DE: 0 = keine Aenderung; 1 = 1..79; 2 = 80..399; 3 = 400..1599; 4 = 1600+ geaend
 ### Wochenvolumen / Weekly Volume
 
 ```text
-Wochen / Weeks 01..26 | 2025-11-30..2026-05-30
+Wochen / Weeks 01..26 | 2025-12-14..2026-06-13
    cap 20000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        16667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-       13333 | . . . . . . . . . . . . . . . . . # . . . . . . . .
-       10000 | . . . . . . . . . . . . . . . . . # . . # . . . . .
-        6667 | . . . . . . . . . . . . . . . . . # . # # . . . . #
-        3333 | . . . . . . # . . . . . . . # . . # . # # . . . . #
+       13333 | . . . . . . . . . . . . . . . # . . . . . . . . . .
+       10000 | . . . . . . . . . . . . . . . # . . # . . . . . . .
+        6667 | . . . . . . . . . . . . . . . # . # # . . . . # . .
+        3333 | . . . . # . . . . . . . # . . # . # # . . . . # . .
            0 +-----------------------------------------------------
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-05-31..2026-11-28
+Wochen / Weeks 27..52 | 2026-06-14..2026-12-12
   cap 100000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        83333 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        66667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-       50000 | . . . . . . . . . . . . . . . . . . . . . . . # . .
-       33333 | . . . . # . . . . . . . . . . . . . . . . . . # . .
-       16667 | . . . . # . . # . . . . . . . . # . . . . . . # . .
+       50000 | . . . . . . . . . . . . . . . . . . . . . # . . . .
+       33333 | . . # . . . . . . . . . . . . . . . . . . # . . . .
+       16667 | . . # . . # . . . . . . . . # . . . . . . # . . . .
            0 +-----------------------------------------------------
 ```
 
@@ -255,24 +255,24 @@ Das Wochenvolumen zeigt Additionen plus Loeschungen. Es ist Aenderungsaktivitaet
 ### Kumulative Entwicklung / Cumulative Development
 
 ```text
-Wochen / Weeks 01..26 | 2025-11-30..2026-05-30
+Wochen / Weeks 01..26 | 2025-12-14..2026-06-13
   cap 100000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        83333 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        66667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-       50000 | . . . . . . . . . . . . . . . . . . . . . # # # # #
-       33333 | . . . . . . . . . . . . . . . . . . . # # # # # # #
-       16667 | . . . . . . . . . . . . . . . . . # # # # # # # # #
+       50000 | . . . . . . . . . . . . . . . . . . . # # # # # # #
+       33333 | . . . . . . . . . . . . . . . . . # # # # # # # # #
+       16667 | . . . . . . . . . . . . . . . # # # # # # # # # # #
            0 +-----------------------------------------------------
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-05-31..2026-11-28
+Wochen / Weeks 27..52 | 2026-06-14..2026-12-12
   cap 500000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
       416667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
       333333 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-      250000 | . . . . . . . . . . . . . . . . . . . . . . . # # #
-      166667 | . . . . . . . . # # # # # # # # # # # # # # # # # #
-       83333 | . . . . # # # # # # # # # # # # # # # # # # # # # #
+      250000 | . . . . . . . . . . . . . . . . . . . . . # # # # #
+      166667 | . . . . . . # # # # # # # # # # # # # # # # # # # #
+       83333 | . . # # # # # # # # # # # # # # # # # # # # # # # #
            0 +-----------------------------------------------------
 ```
 
@@ -287,9 +287,9 @@ Last 12 calendar months
   cap 200000 | . . . . . . . . . . . .
       166667 | . . . . . . . . . . . .
       133333 | . . . . . . . . . . . .
-      100000 | . . . . . . . # . . . .
-       66667 | . . . . . . . # . . . .
-       33333 | . . . . . . . # . # . #
+      100000 | . . . . . . # . . . . .
+       66667 | . . . . . . # . . . . .
+       33333 | . . . . . . # . # . # .
            0 +-------------------------
 ```
 
@@ -301,8 +301,8 @@ Es liegen keine belastbaren Phasendaten vor. Deshalb zeigt dieses Diagramm Monat
 
 ```text
 Scale: 0..100x
-80 lines/day       [###############.....] 73.7x
-100 lines/day      [############........] 58.9x
+80 lines/day       [###############.....] 75.4x
+100 lines/day      [############........] 60.3x
 ```
 
 Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen Referenzen. Sie messen keine Arbeitszeit.
@@ -315,7 +315,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..10000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 100
-Visible repository [############........] 5893.7
+Visible repository [############........] 6029.7
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -324,13 +324,12 @@ Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schre
 
 ### Textalternative / Text Alternative
 
-DE: Das Fenster beginnt am 2025-11-30 und endet am 2026-11-23. Es enthaelt 133 aktive und 226 inaktive vergangene Tage. Peak-Tag: 2026-11-13 / 57741. Peak-Woche: 2026-11-08 / 58047. Laengste Serie: 11 Tage (2026-07-16..2026-07-26).
+DE: Das Fenster beginnt am 2025-12-14 und endet am 2026-12-12. Es enthaelt 130 aktive und 234 inaktive vergangene Tage. Peak-Tag: 2026-11-13 / 57741. Peak-Woche: 2026-11-08 / 58047. Laengste Serie: 11 Tage (2026-07-16..2026-07-26).
 
-*EN: The window starts on 2025-11-30 and ends on 2026-11-23. It contains 133 active and 226 inactive elapsed days. Peak day: 2026-11-13 / 57741. Peak week: 2026-11-08 / 58047. Longest streak: 11 days (2026-07-16..2026-07-26).*
+*EN: The window starts on 2025-12-14 and ends on 2026-12-12. It contains 130 active and 234 inactive elapsed days. Peak day: 2026-11-13 / 57741. Peak week: 2026-11-08 / 58047. Longest streak: 11 days (2026-07-16..2026-07-26).*
 
 | Monat / Month | Geaenderte Textzeilen / Changed text lines |
 |---|---:|
-| 2025-12 | 298 |
 | 2026-01 | 6764 |
 | 2026-02 | 29 |
 | 2026-03 | 19022 |
@@ -342,5 +341,6 @@ DE: Das Fenster beginnt am 2025-11-30 und endet am 2026-11-23. Es enthaelt 133 a
 | 2026-09 | 38941 |
 | 2026-10 | 10354 |
 | 2026-11 | 59975 |
+| 2026-12 | 2 |
 
 <!-- project-statistics-v2:end -->
