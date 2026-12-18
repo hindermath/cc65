@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "purpose": "Verified installation of the authorised fourteen security-policy patch releases; preset IDs and priorities retained; no Spec Kit execution or model call.",
-  "baselineCommit": "00a505320c241de6a35844f59aa2a8c43047d782",
+  "baselineCommit": "77eea6244ba1d886c2c5733379fd866563248217",
   "hashContract": "sha256-utf8-lf-bom-or-raw-v1",
-  "registrySha256": "d51f35805863bce6809203cd7b882bb1c82ea57156e5ae92834d865e35ce8314",
+  "registrySha256": "91880e2826bfecd7361f2fc7058dddb614e9ec00ff206418c8c3b01247c81f1e",
   "presets": [
     {
       "id": "security-governance",
@@ -16,12 +16,12 @@
     },
     {
       "id": "secure-development-assurance-governance",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "priority": 15,
       "enabled": true,
-      "manifest_hash": "sha256:2d79cc9d2b1fa8f9b925966f495e9f2ee58f45d664803bc130228f20449f9de8",
-      "fileCount": 46,
-      "contentSha256": "b7efcb9c96bc38260d65e4f5847aa2741bb74ce5a0851f70e879f7ddf15b8887"
+      "manifest_hash": "sha256:4c7fa7287f2ce16ffa549215d2f44465a4a2a4d7d3cbb10cd07c666a8e7c2df4",
+      "fileCount": 48,
+      "contentSha256": "0b5e8def20ba59acd3c61539cc14312bc8793cad761abb20d4117845e2b1f157"
     },
     {
       "id": "architecture-governance",
@@ -115,12 +115,12 @@
     },
     {
       "id": "project-statistics-governance",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "priority": 90,
       "enabled": true,
-      "manifest_hash": "sha256:5df28b92acb7d6182974efe4156de84a1197e332b41737865bb793c5c6bca212",
-      "fileCount": 117,
-      "contentSha256": "3368e7b85c3360158c7c22ea9857b1aada4d7bc2214c8da94c3bff7f656ee98a"
+      "manifest_hash": "sha256:146039ad8113b8d348acb4197ead383419fd8f2b4db310ccdc8ea3eab4917362",
+      "fileCount": 119,
+      "contentSha256": "8214c306fa5fc61eb97f827b4af62770d7418c29737043ae0bf4a87f134e8335"
     },
     {
       "id": "intake-authoring-governance",
