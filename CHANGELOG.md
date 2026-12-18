@@ -1,5 +1,56 @@
 # Changelog
 
+## [0.5.0](https://github.com/hindermath/cc65/compare/v0.4.0...v0.5.0) (2026-12-18)
+
+
+### Features / Neue Funktionen
+
+* adopt the canonical fifteen-preset governance profile ([8703198](https://github.com/hindermath/cc65/commit/870319874a768044ff09138f2560b91ae5a9d7a4))
+
+
+### Bug Fixes / Fehlerbehebungen
+
+* keep installed matrix hashes stable across checkouts and synchronize evidence ([97466a7](https://github.com/hindermath/cc65/commit/97466a7f83df93f2c729ee881e04068c7d2b7e1c))
+
+
+### Documentation / Dokumentation
+
+* refresh cc65 reproducible statistics evidence ([9e6acc6](https://github.com/hindermath/cc65/commit/9e6acc61dbf1aab6b002c33cb44ffb9825af1729))
+* refresh cc65 statistics for setup-uv update ([0541473](https://github.com/hindermath/cc65/commit/0541473c18e8fee0ad4cdf0191845216106c4227))
+* refresh dependency update statistics evidence ([4fbaac9](https://github.com/hindermath/cc65/commit/4fbaac946ebd0bc6439d82262af22997897f6be8))
+* refresh governed project statistics for fleet alignment ([a299bc0](https://github.com/hindermath/cc65/commit/a299bc0a581609ae1034e232d9f538456181ced7))
+* refresh installed project statistics for the release-please update ([0af9029](https://github.com/hindermath/cc65/commit/0af90294107160556dca938670ab797c13fe34ee))
+* refresh installed project statistics for the updated presets ([0faacce](https://github.com/hindermath/cc65/commit/0faacce1bba49786a36cb234b4b96608b4058c3f))
+* refresh installed project statistics for the updated presets ([0dcbbf6](https://github.com/hindermath/cc65/commit/0dcbbf6e76eb89e004a1c71ea9eec89ad0cc9325))
+* refresh installed project statistics for the updated presets ([0a0a3c7](https://github.com/hindermath/cc65/commit/0a0a3c752c6bd9488ff38f7dc61af21e5d1f2c6d))
+* refresh installed project statistics for the updated presets ([c4f50af](https://github.com/hindermath/cc65/commit/c4f50afa63be6a270062fc9a7c2366114083f1a0))
+* refresh installed project statistics proof for SDK 11 ([7c593f9](https://github.com/hindermath/cc65/commit/7c593f9a87edb34b1600266da0abfbf0eb6861c3))
+* refresh Profile 2 after .NET SDK 11 selection ([78831c8](https://github.com/hindermath/cc65/commit/78831c840850906b6800708154fd73f545325518))
+* refresh Profile 2 for the release-please update ([c69d768](https://github.com/hindermath/cc65/commit/c69d7681540bfc808f9e857f28d5b64bf6c82d28))
+* refresh project statistics after preset updates ([7552760](https://github.com/hindermath/cc65/commit/7552760e766c00c266733003955c154ea083980d))
+* refresh project statistics after preset updates ([f441eaa](https://github.com/hindermath/cc65/commit/f441eaa455ae712563df1cff3cf5a84d4ec1d119))
+* refresh project statistics after preset updates ([eeefbd2](https://github.com/hindermath/cc65/commit/eeefbd2d727157a240ce44338b80b2dcece1c396))
+* refresh project statistics after preset updates ([6cbb57c](https://github.com/hindermath/cc65/commit/6cbb57c3346a9108f42f2aed05f211c0a4f10712))
+* refresh project statistics after preset updates ([2a39ab8](https://github.com/hindermath/cc65/commit/2a39ab8c8a7bddb90c8e28a6468d4a0dbf7006d8))
+* refresh project statistics for fleet alignment ([8a2af86](https://github.com/hindermath/cc65/commit/8a2af8648c6eda3cab1a3c9f1fe325c1ca540c15))
+* refresh statistics for dependency update ([473a9bf](https://github.com/hindermath/cc65/commit/473a9bf99b7e6bac98a75f8dd7d9b2c7f9f28788))
+* use the reproducible cc65 statistics cutoff ([09756fb](https://github.com/hindermath/cc65/commit/09756fb794e502021708ccb85f780474ae3402cf))
+
+
+### Maintenance / Wartung
+
+* align fleet maintenance, governance and security guidance ([27b22dc](https://github.com/hindermath/cc65/commit/27b22dcafc13bb5e8023eb5217d6953f2240c58a))
+* align fleet maintenance, governance and security guidance ([6d70e7f](https://github.com/hindermath/cc65/commit/6d70e7f899b7100ee20624e4897a9cceb3232bbd))
+* align preset version references and verification with updated packages ([fd09545](https://github.com/hindermath/cc65/commit/fd095454a48ee2f29875005b939a08c4705da23c))
+* **deps:** bump astral-sh/setup-uv ([21d52f3](https://github.com/hindermath/cc65/commit/21d52f336906e78daad953e7112b397fb1bf0792))
+* **deps:** bump astral-sh/setup-uv ([ae76774](https://github.com/hindermath/cc65/commit/ae76774f4e71f5285dd7fbc26f5ddddcce56a921))
+* **deps:** bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the github-actions-minor-patch group ([1758805](https://github.com/hindermath/cc65/commit/1758805273d33bdc8e26ba9eb0036a1e088f8ff7))
+* **deps:** bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the github-actions-minor-patch group ([ba71e47](https://github.com/hindermath/cc65/commit/ba71e477022c531f4b7ada359c36b6e724f52183))
+* **deps:** bump googleapis/release-please-action ([f03eb9f](https://github.com/hindermath/cc65/commit/f03eb9feedf53cebf6a8683c3a7824a09647695e))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 in the github-actions-minor-patch group ([77eea62](https://github.com/hindermath/cc65/commit/77eea6244ba1d886c2c5733379fd866563248217))
+* update Assurance to v0.1.11 and Project Statistics to v0.1.5 ([fe9422c](https://github.com/hindermath/cc65/commit/fe9422c995e578cc0e51cda05c6e31560bc3bd7f))
+* update Assurance to v0.1.11 and Project Statistics to v0.1.5 ([307e175](https://github.com/hindermath/cc65/commit/307e175c88fcb78223ad8e6776252395ad7d9d6c))
+
 ## [0.4.0](https://github.com/hindermath/cc65/compare/v0.3.0...v0.4.0) (2026-11-20)
 
 
