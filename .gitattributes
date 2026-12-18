@@ -3,3 +3,5 @@
 # Byte-bound rollout inputs must survive native Windows checkouts unchanged.
 scripts/config/spec-kit-project-statistics-governance-presets.json text eol=lf
 .specify/presets/secure-development-assurance-governance/** text eol=lf
+scripts/config/spec-kit-constitution-governance-presets.json text eol=lf
+.specify/presets/constitution-governance/** text eol=lf
