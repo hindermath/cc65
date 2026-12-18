@@ -167,25 +167,25 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 
 | Kennzahl / Metric | Wert / Value |
 |---|---:|
-| Textbasis / Text base | 783950 lines |
-| Textdateien / Text files | 5742 |
+| Textbasis / Text base | 784448 lines |
+| Textdateien / Text files | 5743 |
 | Beobachtbarer Zeitraum / Observable period | 2025-12-21..2026-12-18 |
 | Aktivtage / Active days | 132 |
-| Relevante Commits / Relevant commits | 410 |
-| Zeilen je Aktivtag / Lines per active day | 5939.0 |
+| Relevante Commits / Relevant commits | 411 |
+| Zeilen je Aktivtag / Lines per active day | 5942.8 |
 | Peak-Tag im Fenster / Peak day in window | 2026-11-13 / 57741 |
 | Peak-Woche im Fenster / Peak week in window | 2026-11-08 / 58047 |
 | Laengste Serie / Longest streak | 11 days |
-| Speedup vs. 80 lines/day | 74.2x |
+| Speedup vs. 80 lines/day | 74.3x |
 | Speedup vs. 100 lines/day | 59.4x |
-| Methodik / Methodology | v2; source `307e175c88fc` |
+| Methodik / Methodology | v2; source `a9ed9fe4b934` |
 
 ### Artefaktmix / Artifact Mix
 
 ```text
 Produktiv / Production          [######..............]  28.3% | 222145
 Tests                           [####................]  21.2% | 165950
-Dokumentation / Documentation   [#####...............]  24.7% | 193384
+Dokumentation / Documentation   [#####...............]  24.7% | 193882
 Skripte / Scripts               [#...................]   4.7% | 36849
 Konfiguration / Configuration   [#...................]   0.2% | 1797
 Daten und Medien / Data and media [....................]   0.0% | 0
@@ -216,7 +216,7 @@ Mo/Mo  1 0 1 4 4 0 0 0 2 0 0 0 0 4 3 0 0 2 0 0 2 0 1 0 1 1
 Di/Tu  0 0 0 3 4 4 0 0 0 0 2 0 0 0 0 1 0 2 1 3 0 0 0 0 0 0
 Mi/We  0 0 0 0 2 4 1 0 0 0 2 0 0 0 1 1 2 2 0 0 0 0 0 0 0 1
 Do/Th  1 4 0 1 4 0 0 4 0 0 0 0 0 1 0 0 2 1 0 0 2 0 0 0 0 0
-Fr/Fr  0 2 4 4 4 1 0 1 0 0 0 0 0 0 0 0 0 2 0 0 4 3 0 0 0 2
+Fr/Fr  0 2 4 4 4 1 0 1 0 0 0 0 0 0 0 0 0 2 0 0 4 3 0 0 0 3
 Sa/Sa  0 4 4 2 4 2 1 2 0 0 0 3 4 4 3 3 0 0 0 0 1 0 0 0 0 -
 ```
 
@@ -301,7 +301,7 @@ Es liegen keine belastbaren Phasendaten vor. Deshalb zeigt dieses Diagramm Monat
 
 ```text
 Scale: 0..100x
-80 lines/day       [###############.....] 74.2x
+80 lines/day       [###############.....] 74.3x
 100 lines/day      [############........] 59.4x
 ```
 
@@ -315,7 +315,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..10000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 100
-Visible repository [############........] 5939.0
+Visible repository [############........] 5942.8
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -341,6 +341,6 @@ DE: Das Fenster beginnt am 2025-12-21 und endet am 2026-12-18. Es enthaelt 132 a
 | 2026-09 | 38941 |
 | 2026-10 | 10354 |
 | 2026-11 | 59975 |
-| 2026-12 | 288 |
+| 2026-12 | 788 |
 
 <!-- project-statistics-v2:end -->
