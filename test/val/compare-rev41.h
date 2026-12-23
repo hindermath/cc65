@@ -4,8 +4,6 @@
 ** -- Result of comparison is always (true|false)
 ** -- Condition is (never|always) true
 **
-** TODO: Enable BUG_3061_FIXED cases once issue #3061 is fixed.
-**
 ** License: Public Domain
 **
 ** This software is provided 'as-is', without any express or implied warranty.
@@ -334,9 +332,7 @@ void uint_loc_to_slit_E5(void)
         v = 32769U;
         MUST_BE_GREATER_THAN(v, NP31);
         MUST_BE_GREATER_THAN(v, N65536);
-#if BUG_3061_FIXED
         MUST_BE_GREATER_THAN(v, N32768);
-#endif
         MUST_BE_GREATER_THAN(v, UN65535);
         MUST_BE_GREATER_THAN(v, UN32768);
         MUST_BE_EQUAL(v, N32767);
@@ -344,10 +340,8 @@ void uint_loc_to_slit_E5(void)
 
         marker = 0xE600; /* +8 for each macro */
         v = 65280U;
-#if BUG_3061_FIXED
         MUST_BE_GREATER_THAN(v, N32768);
         MUST_BE_GREATER_THAN(v, N257);
-#endif
         MUST_BE_GREATER_THAN(v, UN65535);
         MUST_BE_GREATER_THAN(v, UN32768);
         MUST_BE_EQUAL(v, N256);
@@ -367,13 +361,11 @@ void uint_loc_to_slit_E7(void)
         MUST_BE_GREATER_THAN(v, NP31);
         MUST_BE_GREATER_THAN(v, NP24);
         MUST_BE_GREATER_THAN(v, N65536);
-#if BUG_3061_FIXED
         MUST_BE_GREATER_THAN(v, N32768);
         MUST_BE_GREATER_THAN(v, N32767);
         MUST_BE_GREATER_THAN(v, N257);
         MUST_BE_GREATER_THAN(v, N256);
         MUST_BE_GREATER_THAN(v, N255);
-#endif
         MUST_BE_GREATER_THAN(v, UN65535);
         MUST_BE_GREATER_THAN(v, UN32768);
         MUST_BE_GREATER_THAN(v, UN32767);
@@ -393,13 +385,11 @@ void uint_loc_to_slit_E8(void)
         MUST_BE_GREATER_THAN(v, NP31);
         MUST_BE_GREATER_THAN(v, NP24);
         MUST_BE_GREATER_THAN(v, N65536);
-#if BUG_3061_FIXED
         MUST_BE_GREATER_THAN(v, N32768);
         MUST_BE_GREATER_THAN(v, N32767);
         MUST_BE_GREATER_THAN(v, N257);
         MUST_BE_GREATER_THAN(v, N256);
         MUST_BE_GREATER_THAN(v, N255);
-#endif
         MUST_BE_GREATER_THAN(v, UN65535);
         MUST_BE_GREATER_THAN(v, UN32768);
         MUST_BE_GREATER_THAN(v, UN32767);
