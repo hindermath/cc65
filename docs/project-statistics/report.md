@@ -12,7 +12,7 @@ Git-bound inventory and activity; not a measure of quality, learning performance
 | Textdateien / Text files | 5855 |
 | Textzeilen / Text lines | 790061 |
 | Aktivtage / Active days | 137 |
-| Stichtag / As of | 2026-12-23 |
+| Stichtag / As of | 2026-12-22 |
 | Fensterbeginn / Window start | 2025-12-28 |
 | Zeitzone / Time zone | UTC |
 
@@ -53,7 +53,7 @@ Wochen / Weeks 27..52 | 2026-06-28..2026-12-26
 So/Su  0 0 1 4 3 0 4 0 0 1 0 4 4 0 4 0 3 3 0 0 1 0 1 1 0 0
 Mo/Mo  0 1 4 0 0 0 0 2 0 0 0 0 0 3 1 0 0 0 1 2 0 1 1 1 1 1
 Di/Tu  0 0 3 4 4 0 0 0 0 2 0 0 0 0 1 2 2 1 3 0 0 0 0 4 0 1
-Mi/We  0 0 0 2 4 1 0 0 0 2 0 0 0 1 0 2 2 0 2 0 0 1 0 0 1 0
+Mi/We  0 0 0 2 4 1 0 0 0 2 0 0 0 1 0 2 2 0 2 0 0 1 0 0 1 -
 Do/Th  4 0 1 4 0 0 4 0 0 0 0 0 1 0 0 0 1 0 0 2 0 1 0 2 0 -
 Fr/Fr  2 4 4 4 1 0 1 0 0 0 0 0 0 0 0 0 2 0 0 4 3 0 0 0 4 -
 Sa/Sa  4 4 1 4 2 1 4 0 0 0 3 4 4 3 3 0 0 0 0 2 0 0 0 0 0 -
