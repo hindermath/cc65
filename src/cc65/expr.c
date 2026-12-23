@@ -2365,6 +2365,7 @@ static void hie_compare (const GenDesc* Ops,    /* List of generators */
     token_t Tok;                        /* The operator token */
     unsigned ltype;
     int rconst;                         /* Operand is a constant */
+    const Type* CmpType;                /* Common integer type, if any */
 
 
     ExprWithCheck (hienext, Expr);
@@ -2467,6 +2468,12 @@ static void hie_compare (const GenDesc* Ops,    /* List of generators */
             }
         }
 
+        /* Integer comparisons use the promoted target type. Pointer
+        ** comparisons do not undergo the usual arithmetic conversions.
+        */
+        CmpType = IsClassInt (Expr->Type) && IsClassInt (Expr2.Type) ?
+                  ArithmeticConvert (Expr->Type, Expr2.Type) : 0;
+
         /* Check for numeric constant operands */
         if ((ED_IsEntityAddr (Expr) && ED_IsNullPtr (&Expr2)) ||
             (ED_IsNullPtr (Expr) && ED_IsEntityAddr (&Expr2))) {
@@ -2539,9 +2546,13 @@ static void hie_compare (const GenDesc* Ops,    /* List of generators */
             /* Both operands are numeric constant, remove the generated code */
             RemoveCode (&Mark1);
 
-            /* Determine if this is a signed or unsigned compare */
-            if (IsClassInt (Expr->Type) && IsSignSigned (Expr->Type) &&
-                IsClassInt (Expr2.Type) && IsSignSigned (Expr2.Type)) {
+            /* Convert both constants before folding the comparison. */
+            if (CmpType) {
+                Expr->Type = Expr2.Type = CmpType;
+                LimitExprValue (Expr, 0);
+                LimitExprValue (&Expr2, 0);
+            }
+            if (CmpType && IsSignSigned (CmpType)) {
 
                 /* Evaluate the result for signed operands */
                 signed long Val1 = Expr->IVal;
@@ -2585,8 +2596,7 @@ static void hie_compare (const GenDesc* Ops,    /* List of generators */
             /* Determine the signedness of the operands */
             int LeftSigned  = IsSignSigned (Expr->Type);
             int RightSigned = IsSignSigned (Expr2.Type);
-            int CmpSigned   = IsClassInt (Expr->Type) && IsClassInt (Expr2.Type) &&
-                              IsSignSigned (ArithmeticConvert (Expr->Type, Expr2.Type));
+            int CmpSigned   = CmpType && IsSignSigned (CmpType);
 
             /* If the right hand side is constant, and the generator function
             ** expects the lhs in the primary, remove the push of the primary
@@ -2703,6 +2713,14 @@ static void hie_compare (const GenDesc* Ops,    /* List of generators */
             } else {
                 unsigned rtype = CG_TypeOf (Expr2.Type) | (flags & CF_CONST);
                 flags |= g_typeadjust (ltype, rtype);
+
+                /* A negative constant converted to unsigned must wrap at
+                ** the target width before the generator tests its range.
+                */
+                if (rconst && CmpType && !CmpSigned) {
+                    Expr2.Type = CmpType;
+                    LimitExprValue (&Expr2, 0);
+                }
             }
 
             /* If the comparison is made as unsigned types and the right is a
