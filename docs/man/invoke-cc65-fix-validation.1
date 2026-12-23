@@ -1,0 +1,40 @@
+.TH INVOKE-CC65-FIX-VALIDATION 1 "December 2026" "cc65 fork" "User Commands"
+.SH NAME
+Invoke-CC65FixValidation.sh \- Offline-Paket vorbereiten und pruefen / prepare and validate an offline kit
+.SH SYNOPSIS
+.B bash scripts/Invoke-CC65FixValidation.sh
+.RB [ -Mode " Package|Preflight|Run" ]
+.RB [ -PackageDirectory " PATH" ]
+.RB [ -Repository " PATH" ]
+.RB [ -ToolchainBin " PATH" ]
+.RB [ -HostBits " 32|64" ]
+.RB [ -OutputRoot " PATH" ]
+.RB [ -Jobs " N" ]
+.RB [ -FocusedOnly ]
+.RB [ -MacSmoke ]
+.SH DESCRIPTION
+DE: Bash delegiert an den gemeinsamen PowerShell-7-Cmdlet-Lauf
+Invoke-CC65FixValidation. Package exportiert fuenf exakte lokale Git-Commits.
+Preflight prueft SHA-256. Run baut und prueft jeden Stand einzeln.
+.PP
+EN: Bash delegates to the shared PowerShell 7 cmdlet runner
+Invoke-CC65FixValidation. Package exports five exact local Git commits.
+Preflight checks SHA-256. Run builds and tests each revision separately.
+.SH OPTIONS
+DE: Alle Parameter entsprechen der PowerShell-Hilfe. Standardmaessig erfolgt
+eine vollstaendige Regression. FocusedOnly erzeugt Teilnachweise, MacSmoke
+ausschliesslich macOS-Ablaufevidenz. HostBits muss der C-Probe entsprechen.
+.PP
+EN: Parameters match the PowerShell help. Full regression is the default.
+FocusedOnly produces partial evidence, MacSmoke only macOS workflow evidence.
+HostBits must match the C probe.
+.SH OUTPUT
+DE: Neue Laufverzeichnisse enthalten summary.json, commands.csv und Logs.
+Abbrueche oder Fehler gelten als unvollstaendige Profile. Es erfolgen weder
+Installation noch Upload, Push oder Merge.
+.PP
+EN: New run directories contain summary.json, commands.csv and logs.
+Aborted or failed runs are incomplete profiles. No installation, upload,
+push or merge is performed.
+.SH SEE ALSO
+docs/validation/windows-five-fixes.md, Get-Help Invoke-CC65FixValidation.ps1 -Full
