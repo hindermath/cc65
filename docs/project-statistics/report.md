@@ -9,27 +9,27 @@ Git-bound inventory and activity; not a measure of quality, learning performance
 
 | Kennzahl / Metric | Wert / Value |
 | --- | --- |
-| Textdateien / Text files | 5809 |
-| Textzeilen / Text lines | 787134 |
-| Aktivtage / Active days | 127 |
-| Stichtag / As of | 2026-12-22 |
+| Textdateien / Text files | 5855 |
+| Textzeilen / Text lines | 790061 |
+| Aktivtage / Active days | 137 |
+| Stichtag / As of | 2026-12-23 |
 | Fensterbeginn / Window start | 2025-12-28 |
 | Zeitzone / Time zone | UTC |
 
 Quellrevision / Source revision:
-f00eab921d0b8aef41f166f035d3fad362bc7ab1
+8d7fa00aad857493ce2081a0033ac82631ca027e
 
 ### Artefakte / Artifacts
 
 | Kategorie / Category | Dateien / Files | Zeilen / Lines |
 | --- | ---: | ---: |
-| Production | 868 | 222145 |
-| Tests | 953 | 166181 |
-| Documentation | 1416 | 196053 |
+| Production | 868 | 222202 |
+| Tests | 998 | 168990 |
+| Documentation | 1416 | 196071 |
 | Scripts | 167 | 37127 |
-| Configuration | 35 | 1801 |
+| Configuration | 35 | 1805 |
 | DataMedia | 0 | 0 |
-| Other | 2370 | 163827 |
+| Other | 2371 | 163866 |
 
 ### Aktivitaet / Activity
 
@@ -50,13 +50,13 @@ Sa/Sa  0 3 2 1 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 1 2 0 0 2 0
 
 ```text
 Wochen / Weeks 27..52 | 2026-06-28..2026-12-26
-So/Su  0 0 1 4 3 0 4 0 0 1 0 4 4 0 4 0 3 3 0 0 0 0 0 0 0 0
-Mo/Mo  0 1 4 0 0 0 0 2 0 0 0 0 0 3 1 0 0 0 0 2 0 1 0 1 1 1
-Di/Tu  0 0 3 4 4 0 0 0 0 2 0 0 0 0 1 2 2 1 3 0 0 0 0 0 0 1
-Mi/We  0 0 0 2 4 1 0 0 0 2 0 0 0 1 0 2 2 0 0 0 0 0 0 0 1 -
-Do/Th  4 0 1 4 0 0 4 0 0 0 0 0 1 0 0 0 1 0 0 2 0 0 0 0 0 -
+So/Su  0 0 1 4 3 0 4 0 0 1 0 4 4 0 4 0 3 3 0 0 1 0 1 1 0 0
+Mo/Mo  0 1 4 0 0 0 0 2 0 0 0 0 0 3 1 0 0 0 1 2 0 1 1 1 1 1
+Di/Tu  0 0 3 4 4 0 0 0 0 2 0 0 0 0 1 2 2 1 3 0 0 0 0 4 0 1
+Mi/We  0 0 0 2 4 1 0 0 0 2 0 0 0 1 0 2 2 0 2 0 0 1 0 0 1 0
+Do/Th  4 0 1 4 0 0 4 0 0 0 0 0 1 0 0 0 1 0 0 2 0 1 0 2 0 -
 Fr/Fr  2 4 4 4 1 0 1 0 0 0 0 0 0 0 0 0 2 0 0 4 3 0 0 0 4 -
-Sa/Sa  4 4 1 4 2 1 4 0 0 0 3 4 4 3 3 0 0 0 0 1 0 0 0 0 0 -
+Sa/Sa  4 4 1 4 2 1 4 0 0 0 3 4 4 3 3 0 0 0 0 2 0 0 0 0 0 -
 ```
 
 | Datum / Date | Hinzu / Added | Entfernt / Removed |
@@ -175,14 +175,24 @@ Sa/Sa  4 4 1 4 2 1 4 0 0 0 3 4 4 3 3 0 0 0 0 1 0 0 0 0 0 -
 | 2026-10-23 | 129 | 10 |
 | 2026-10-25 | 534 | 42 |
 | 2026-10-27 | 17 | 0 |
-| 2026-11-03 | 671 | 425 |
+| 2026-11-02 | 2 | 1 |
+| 2026-11-03 | 760 | 428 |
+| 2026-11-04 | 84 | 18 |
 | 2026-11-09 | 101 | 1 |
 | 2026-11-12 | 142 | 0 |
 | 2026-11-13 | 54783 | 2958 |
-| 2026-11-14 | 50 | 12 |
+| 2026-11-14 | 99 | 12 |
+| 2026-11-15 | 17 | 2 |
 | 2026-11-20 | 425 | 405 |
 | 2026-11-23 | 1 | 1 |
+| 2026-11-25 | 22 | 17 |
+| 2026-11-26 | 21 | 18 |
+| 2026-11-29 | 1 | 0 |
+| 2026-11-30 | 1 | 1 |
+| 2026-12-06 | 4 | 0 |
 | 2026-12-07 | 1 | 1 |
+| 2026-12-08 | 5525 | 2473 |
+| 2026-12-10 | 0 | 355 |
 | 2026-12-14 | 1 | 1 |
 | 2026-12-16 | 14 | 2 |
 | 2026-12-18 | 8332 | 5100 |
