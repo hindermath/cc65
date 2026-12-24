@@ -39,6 +39,36 @@ int main (void)
     CHECK (-1L < 0U);
     CHECK ((unsigned char) 255 > -1);
 
+    /* Additional constant comparisons from avolkov76's #3066 example.
+    ** Promote signed char to int before converting to the unsigned type.
+    */
+    CHECK ((signed char) -127 > 65408U);
+    CHECK ((signed char) -127 > -128U);
+    CHECK ((signed char) -127 == -127U);
+    CHECK ((signed char) -127 < -126U);
+    CHECK ((signed char) -127 > 65408UL);
+    CHECK ((signed char) -127 > -128UL);
+    CHECK ((signed char) -127 == -127UL);
+    CHECK ((signed char) -127 < -126UL);
+
+    /* Casts and U suffixes must both preserve the unsigned int value
+    ** when the common type is signed long.
+    */
+    CHECK ((unsigned) 32785 >= -669778560L);
+    CHECK (!((unsigned) 32768 < -65536L));
+    CHECK (32785U >= -669778560L);
+    CHECK (!(32768U < -65536L));
+    CHECK (65535U > -1L);
+
+    /* Wrap at the common unsigned width, but keep signed pairs signed. */
+    CHECK (!(-32769L >= 4294967295UL));
+    CHECK (-1L == 4294967295UL);
+    CHECK (4294967295UL > -2L);
+    CHECK (-1 > 0U);
+    CHECK (0U < -30000);
+    CHECK (-1 < 0);
+    CHECK (-1L < 0);
+
     printf ("Failures: %u\n", Failures);
     return Failures ? EXIT_FAILURE : EXIT_SUCCESS;
 }
