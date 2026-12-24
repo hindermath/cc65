@@ -16,10 +16,14 @@ Invoke-CC65FixValidation.sh \- Offline-Paket vorbereiten und pruefen / prepare a
 DE: Bash delegiert an den gemeinsamen PowerShell-7-Cmdlet-Lauf
 Invoke-CC65FixValidation. Package exportiert fuenf exakte lokale Git-Commits.
 Preflight prueft SHA-256. Run baut und prueft jeden Stand einzeln.
+Beim Export werden Elterncommit und gemeinsame Fork-Basis geprueft,
+auch wenn ein Fix einen zusaetzlichen Testcommit enthaelt.
 .PP
 EN: Bash delegates to the shared PowerShell 7 cmdlet runner
 Invoke-CC65FixValidation. Package exports five exact local Git commits.
 Preflight checks SHA-256. Run builds and tests each revision separately.
+Export checks the parent commit and shared fork base, including revisions
+with an additional test commit.
 .SH OPTIONS
 DE: Alle Parameter entsprechen der PowerShell-Hilfe. Standardmaessig erfolgt
 eine vollstaendige Regression. FocusedOnly erzeugt Teilnachweise, MacSmoke

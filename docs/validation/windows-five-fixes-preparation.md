@@ -3,14 +3,16 @@
 DE: Die Windows-Prüfung ist vorbereitet. Die gewählte Runtime ist
 PowerShell 7 mit nativen MinGW-w64-x86-/x64-Werkzeugen und GNU Make über
 `cmd.exe`. Diese Wahl erlaubt denselben Makefile-Testweg wie bei den
-lokalen Korrekturen und prüft beide `size_t`-Breiten. Die fünf Fix-Commits
-bleiben unverändert. Die Vorbereitung führt keine Windows-Abnahme aus.
+lokalen Korrekturen und prüft beide `size_t`-Breiten. Vier Fix-Stände
+bleiben unverändert; der Divisionsstand enthält zusätzlich den
+Testnachtrag `49bc33727`. Die Vorbereitung führt keine Windows-Abnahme aus.
 
 EN: Windows validation is prepared using PowerShell 7, native MinGW-w64
 x86/x64 tools and GNU Make through `cmd.exe`. This selection preserves
 the Makefile test route used for the local corrections and covers both
-`size_t` widths. The five fix commits are unchanged. Preparation does
-not perform Windows acceptance.
+`size_t` widths. Four fix states are unchanged; the division state also
+includes test follow-up `49bc33727`. Preparation does not perform Windows
+acceptance.
 
 DE: Lokal bestanden sind PowerShell-Syntaxprüfung, Bash-Syntaxprüfung,
 Prüfsummenprüfung über beide Aufrufwege und der macOS-Ablauftest über alle
@@ -68,3 +70,52 @@ EN: Authoritative instructions and acceptance criteria are in
 Package and run data are generated local output under `.gitignore`.
 NIST SSDF, CWE Top 25 and the standards applicability recorded there also
 apply to this preparation evidence. Windows remains the later work step.
+
+## Aktualisierung nach Testerweiterung / Refresh after test extension
+
+DE: Der Divisionsstand ist jetzt
+`49bc33727c824da1045696739debc3f4f854e380`, mit Elterncommit
+`fe25dce9dd290e274c68e92adf7c5015bf978dc6` und unveränderter gemeinsamer
+Fork-Basis. Die 18 Divisionsläufe enthalten nun 3042 Einzelprüfungen,
+einschließlich `/` und `%` mit `100U`. Elterncommit und Basis-Abstammung
+werden beim Export geprüft; beide Ablehnungsfälle wurden lokal getestet.
+Die vier anderen Quell-ZIPs haben dieselben Commit-IDs und SHA-256-Werte
+wie im bisherigen Paket. Die Testdatei im neuen Divisions-ZIP stimmt
+bytegenau mit der committeten Testerweiterung überein.
+
+EN: The division state is now
+`49bc33727c824da1045696739debc3f4f854e380`, with parent commit
+`fe25dce9dd290e274c68e92adf7c5015bf978dc6` and the unchanged shared fork
+base. Its 18 runs now contain 3042 individual checks, including `/` and `%`
+with `100U`. Export verifies parent identity and base ancestry; both
+rejection cases were tested locally. The four other source ZIPs retain
+the previous package's commit IDs and SHA-256 values. The test file in
+the new division ZIP matches the committed test extension byte for byte.
+
+DE: Das aktualisierte Paket besteht erneut Preflight über PowerShell
+und Bash sowie den vollständigen Ablauf mit `-MacSmoke -FocusedOnly`.
+Der Lauf `run-20261224T102009475Z-c75ae346` meldet `MacSmokePassed` für
+alle fünf Quellstände, insgesamt 83 gezielte Testläufe, zusätzlich 22
+sp65-CLI-Aufrufe und die ld65-Allokationskontrollen. Die vollständige
+Testsuite wurde in diesem Paket-Probelauf nicht ausgeführt. Gemessen
+wurden unverändert 8/32/64/64/64 Bit für char/int/long/size_t/Zeiger.
+`windows = false`; die native Windows-Abnahme bleibt offen.
+
+EN: The updated package again passes PowerShell and Bash preflight and
+the complete workflow with `-MacSmoke -FocusedOnly`. Run
+`run-20261224T102009475Z-c75ae346` reports `MacSmokePassed` for all five
+source states: 83 focused test runs, plus 22 sp65 CLI reads and the ld65
+allocation controls. This package smoke test did not run the full suite.
+Measured widths remain 8/32/64/64/64 bits for char/int/long/size_t/pointers.
+`windows = false`; native Windows acceptance remains pending.
+
+DE: Der ältere Vorbereitungsnachweis und seine drei negativen Prüfungen
+bleiben historisch erhalten. `negative-tests.json` der Aktualisierung
+enthält die beiden neuen Prüfungen zu Elterncommit und Basis-Abstammung.
+LP7 bleibt unverändert und unveröffentlicht. Es erfolgte kein Push, PR
+oder öffentlicher Kommentar.
+
+EN: The earlier preparation evidence and its three negative tests remain
+historical evidence. The refresh's `negative-tests.json` records the two
+new parent and base-ancestry checks. LP7 remains unchanged and unpublished.
+No push, PR or public comment was made.

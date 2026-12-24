@@ -7,6 +7,8 @@ Package exportiert exakte Git-Commits. Preflight prueft alle Pruefsummen.
 Run baut jeden Stand frisch und schreibt lokale JSON-, CSV- und Logdateien.
 Package exports exact Git commits. Preflight checks all input hashes.
 Run builds each revision from scratch and writes local JSON, CSV and logs.
+Der Export prueft Elterncommit und gemeinsame Basis auch bei Testnachtraegen.
+Export checks the parent commit and shared base for test follow-ups too.
 .PARAMETER Mode
 Package, Preflight oder Run. Package, Preflight or Run.
 .PARAMETER PackageDirectory
@@ -73,15 +75,22 @@ function Invoke-CC65FixValidation {
         New-Item -ItemType Directory -Path (Join-Path $package 'sources') -Force | Out-Null
         $fixes = @()
         foreach ($fix in $config.fixes) {
-            if ($fix.id -notmatch '^[a-z0-9-]+$' -or $fix.commit -notmatch '^[a-f0-9]{40}$') {
+            $expectedParent = if ($fix.PSObject.Properties.Name -contains 'parent') { $fix.parent } else { $fix.base }
+            if ($fix.id -notmatch '^[a-z0-9-]+$' -or $fix.commit -notmatch '^[a-f0-9]{40}$' -or
+                $fix.base -notmatch '^[a-f0-9]{40}$' -or $expectedParent -notmatch '^[a-f0-9]{40}$') {
                 throw 'Invalid source identity.'
             }
             $parent = & git -C $Repository rev-parse "$($fix.commit)^"
-            if ($LASTEXITCODE -or $parent -ne $fix.base) { throw "Unexpected parent for $($fix.id)" }
+            if ($LASTEXITCODE -or $parent -ne $expectedParent) { throw "Unexpected parent for $($fix.id)" }
+            & git -C $Repository merge-base --is-ancestor $fix.base $fix.commit
+            if ($LASTEXITCODE) { throw "Unexpected base ancestry for $($fix.id)" }
             $zip = "sources/$($fix.id).zip"
             & git -C $Repository archive --format=zip -o (Join-Path $package $zip) $fix.commit
             if ($LASTEXITCODE) { throw "Source export failed for $($fix.id)" }
             $row = $fix | Select-Object *
+            if ($row.PSObject.Properties.Name -notcontains 'parent') {
+                $row | Add-Member -NotePropertyName parent -NotePropertyValue $expectedParent
+            }
             $row | Add-Member -NotePropertyName sourceZip -NotePropertyValue $zip
             $row | Add-Member -NotePropertyName sourceSha256 -NotePropertyValue (Get-FileHash (Join-Path $package $zip)).Hash
             $fixes += $row
@@ -115,7 +124,9 @@ function Invoke-CC65FixValidation {
         }
     }
     foreach ($fix in $manifest.fixes) {
+        $parent = if ($fix.PSObject.Properties.Name -contains 'parent') { $fix.parent } else { $fix.base }
         if ($fix.commit -notmatch '^[a-f0-9]{40}$' -or
+            $parent -notmatch '^[a-f0-9]{40}$' -or
             $fix.base -ne 'd4816793df20e829ba2f311483a3a1513c8d2733' -or
             $fix.id -notmatch '^[a-z0-9-]+$' -or $fix.sourceZip -ne "sources/$($fix.id).zip" -or
             (Get-FileHash -LiteralPath (Join-Path $package $fix.sourceZip)).Hash -ne $fix.sourceSha256) {

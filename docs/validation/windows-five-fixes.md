@@ -14,21 +14,29 @@ data and changes no Git branches.
 
 | Fix | Exact commit | Focused cases |
 | --- | --- | ---: |
-| Division | `fe25dce9dd290e274c68e92adf7c5015bf978dc6` | 18 simulator runs |
+| Division | `49bc33727c824da1045696739debc3f4f854e380` | 18 simulator runs |
 | grc65 | `fd2db5e665e07403e83ed08ad313c5b2eaa02f9a` | 22 |
 | sp65 | `a0b6aa653084b00c2954902770895784b3390c18` | 22 plus 22 CLI reads |
 | ld65 | `432aa1903a8cf968b1e3d138207dedfbe8c6443e` | 8 plus allocation controls |
 | ar65 | `63bf20d479a95214176303e3318852c000c1e9c8` | 13 |
 
-DE: Alle fünf Commits haben die Basis
+DE: Alle fünf Quellstände haben die gemeinsame Fork-Basis
 `d4816793df20e829ba2f311483a3a1513c8d2733`. Die 18 Divisionsläufe
-enthalten zusammen 2592 Einzelprüfungen. Dies ist ein Test der isolierten
+enthalten zusammen 3042 Einzelprüfungen (169 je Lauf), einschließlich
+Division und Modulo mit `100U` sowie zusätzlicher Cast-Kontrollen.
+Der Divisionsstand enthält den ursprünglichen Fix `fe25dce9d` und den
+Testnachtrag `49bc33727`. Der Paketexport prüft den exakten Elterncommit
+und die Abstammung von der gemeinsamen Basis. Dies ist ein Test der isolierten
 Fixes auf dieser Fork-Basis. Eine spätere Kombination oder neue
 Upstream-Basis benötigt eigene Evidenz.
 
-EN: All five commits share base
+EN: All five source states share fork base
 `d4816793df20e829ba2f311483a3a1513c8d2733`. The 18 division runs contain
-2592 individual checks. This validates isolated fixes on this fork base.
+3042 individual checks (169 per run), including division and modulo with
+`100U` and additional cast controls. The division state includes original
+fix `fe25dce9d` and test follow-up `49bc33727`. Package export checks the
+exact parent commit and ancestry from the shared base.
+This validates isolated fixes on this fork base.
 A later combination or a new upstream base needs its own evidence.
 
 ## Voraussetzungen / Prerequisites
