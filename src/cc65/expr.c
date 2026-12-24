@@ -2212,14 +2212,24 @@ static void hie_internal (const GenDesc* Ops,   /* List of generators */
         if (lconst && rconst) {
 
             /* Evaluate the result for operands */
-            unsigned long Val1 = Expr->IVal;
-            unsigned long Val2 = Expr2.IVal;
+            unsigned long Val1;
+            unsigned long Val2;
 
             /* Both operands are constant, remove the generated code */
             RemoveCode (&Mark1);
 
             /* Get the type of the result */
-            Expr->Type = ArithmeticConvert (Expr->Type, Expr2.Type);
+            Expr->Type = Expr2.Type =
+                ArithmeticConvert (Expr->Type, Expr2.Type);
+
+            /* Convert at the target width before dividing or taking a
+            ** remainder. Limiting only the result keeps host-width bits
+            ** from negative operands in an unsigned operation.
+            */
+            LimitExprValue (Expr, 0);
+            LimitExprValue (&Expr2, 0);
+            Val1 = Expr->IVal;
+            Val2 = Expr2.IVal;
 
             /* Handle the op differently for signed and unsigned types */
             switch (Tok) {
