@@ -227,8 +227,8 @@ function Invoke-CC65FixValidation {
             }
             if ($fix.id -eq 'ld65') {
                 $guard = Join-Path $run 'fragment-guard.exe'
-                $args = @('-I','src/common','-I','src/ld65',(Join-Path $package 'fragment-guard.c'),'src/ld65/fragment.c','-o',$guard)
-                Invoke-CC65LoggedCommand $gcc $args (Join-Path $run 'guard-build.log')
+                $guardArguments = @('-I','src/common','-I','src/ld65',(Join-Path $package 'fragment-guard.c'),'src/ld65/fragment.c','-o',$guard)
+                Invoke-CC65LoggedCommand $gcc $guardArguments (Join-Path $run 'guard-build.log')
                 Invoke-CC65LoggedCommand $guard @() (Join-Path $run 'guard-controls.log')
                 if ($widths[3] -eq 32) {
                     Invoke-CC65LoggedCommand $guard @('overflow') (Join-Path $run 'guard-overflow.log')
