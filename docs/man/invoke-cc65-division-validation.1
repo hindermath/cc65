@@ -1,0 +1,42 @@
+.TH INVOKE-CC65-DIVISION-VALIDATION 1 "December 2026" "cc65 fork" "User Commands"
+.SH NAME
+Invoke-CC65DivisionValidation.sh \- Upstream-Divisionsfix offline pruefen / validate upstream division fix offline
+.SH SYNOPSIS
+.B bash scripts/Invoke-CC65DivisionValidation.sh
+.RB [ -Mode " Package|Preflight|Run" ]
+.RB [ -PackageDirectory " PATH" ]
+.RB [ -Repository " PATH" ]
+.RB [ -ToolchainBin " PATH" ]
+.RB [ -HostBits " 32|64" ]
+.RB [ -OutputRoot " PATH" ]
+.RB [ -Jobs " N" ]
+.RB [ -FocusedOnly ]
+.RB [ -MacSmoke ]
+.SH DESCRIPTION
+DE: Bash delegiert an den PowerShell-7-Lauf Invoke-CC65DivisionValidation.
+Package exportiert nur Commit 9ffab1f1a. Preflight prueft Quellen und
+Laufdateien. Run baut frisch und prueft 18 Varianten sowie standardmaessig
+die vollstaendige Testsuite.
+.PP
+EN: Bash delegates to the PowerShell 7 runner Invoke-CC65DivisionValidation.
+Package exports only commit 9ffab1f1a. Preflight checks sources and runner
+assets. Run builds fresh sources and checks 18 variants plus the full
+test suite by default.
+.SH OPTIONS
+DE: Parameter entsprechen der PowerShell-Hilfe. HostBits muss mit den
+gemessenen C-Breiten uebereinstimmen. FocusedOnly erzeugt Teilnachweise;
+MacSmoke erzeugt ausschliesslich macOS-Ablaufevidenz.
+.PP
+EN: Parameters match PowerShell help. HostBits must match measured C
+widths. FocusedOnly produces partial evidence; MacSmoke produces only
+macOS workflow evidence.
+.SH OUTPUT
+DE: Neue Laufverzeichnisse enthalten summary.json, commands.csv und Logs.
+Es erfolgen keine Installation, Netzwerknutzung, Uploads oder Git-Aktionen
+waehrend des Prueflaufs. Package liest ausschliesslich lokale Git-Objekte.
+.PP
+EN: New run directories contain summary.json, commands.csv and logs.
+Validation performs no installation, network access, upload or Git action.
+Package reads only local Git objects.
+.SH SEE ALSO
+docs/validation/windows-upstream-division.md, Get-Help Invoke-CC65DivisionValidation.ps1 -Full
